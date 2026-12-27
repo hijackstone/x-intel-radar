@@ -5,6 +5,17 @@
 
 不是卖账号名单，是卖一套普通人能抄的雷达：每天看清海外赚钱机会、小号爆款、免费福利、潜力开源和 AI 一手信号，并用台账验证自己的判断对不对。
 
+## English summary
+
+**X Intel Radar** — an AI watches 100 hand-picked X accounts every morning and turns the last 24 hours into a 15-minute brief: money opportunities, small-account breakouts, freebies, promising open source, and AI first-hand news.
+
+- **Account mix (free):** 30 indie/money makers, 25 AI sources, 20 agent/open-source builders, 15 Chinese AI accounts, 10 free-tier/cloud accounts — selection criteria below.
+- **Scoring insight:** a small account's views-to-followers multiple (≥3x, under 50k followers) signals a copyable format breaking out; a big account's raw views are just stock. Bookmarks get the highest weight — a bookmark means "I want to take this and use it."
+- **Signal ledger:** every day, 3–5 falsifiable judgments from the brief are logged and reviewed 7 days later, misses included. Template and a real Day-1 example are in this repo.
+- **Real run record:** Dec 23 coverage 91/100 accounts, 441 posts scored; Dec 25 an upstream failure dropped coverage to 53/100 and the brief said so instead of padding; back to 91/100 on Dec 27 (288 posts, 17 picks). Full table below.
+- **Free here:** account mix, scoring formula, a copy-paste prompt ([prompt.md](prompt.md)), ledger template.
+- **Full pack ($19):** the actual 100-account list with replacement rules, running fetch/scoring scripts, fault-tolerance playbook, brief templates, complete signal ledger with reviews → https://jackstoneai.gumroad.com/l/dmpgz
+
 ## 真实运行记录（不吹）
 
 | 日期 | 覆盖账号 | 进入评分帖子 | 精选 |
