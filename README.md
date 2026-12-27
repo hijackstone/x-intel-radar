@@ -1,79 +1,74 @@
-# X 情报雷达 · 免费版
+# X Intel Radar — Free Version
 
-> 我让 AI 替我盯 100 个 X 账号，每天 8 点给我一份 15 分钟读完的中文简报。
-> 这是免费版：账号配比、评分公式、可抄提示词、信号台账模板，全部公开。
+> An AI watches 100 hand-picked X accounts for me every morning and turns the last 24 hours into a 15-minute brief.
 
-不是卖账号名单，是卖一套普通人能抄的雷达：每天看清海外赚钱机会、小号爆款、免费福利、潜力开源和 AI 一手信号，并用台账验证自己的判断对不对。
+This is the free, open-source version: the account mix, the scoring formula, a copy-paste prompt, and a signal-ledger template. The brief covers money opportunities, small-account breakouts, freebies, promising open source, and AI first-hand news.
 
-## English summary
+**Full pack ($19):** the actual 100-account list with replacement rules, the running fetch/scoring scripts, the fault-tolerance playbook, brief templates, and the complete signal ledger with reviews → https://jackstoneai.gumroad.com/l/dmpgz
 
-**X Intel Radar** — an AI watches 100 hand-picked X accounts every morning and turns the last 24 hours into a 15-minute brief: money opportunities, small-account breakouts, freebies, promising open source, and AI first-hand news.
+## Real run record
 
-- **Account mix (free):** 30 indie/money makers, 25 AI sources, 20 agent/open-source builders, 15 Chinese AI accounts, 10 free-tier/cloud accounts — selection criteria below.
-- **Scoring insight:** a small account's views-to-followers multiple (≥3x, under 50k followers) signals a copyable format breaking out; a big account's raw views are just stock. Bookmarks get the highest weight — a bookmark means "I want to take this and use it."
-- **Signal ledger:** every day, 3–5 falsifiable judgments from the brief are logged and reviewed 7 days later, misses included. Template and a real Day-1 example are in this repo.
-- **Real run record:** Dec 23 coverage 91/100 accounts, 441 posts scored; Dec 25 an upstream failure dropped coverage to 53/100 and the brief said so instead of padding; back to 91/100 on Dec 27 (288 posts, 17 picks). Full table below.
-- **Free here:** account mix, scoring formula, a copy-paste prompt ([prompt.md](prompt.md)), ledger template.
-- **Full pack ($19):** the actual 100-account list with replacement rules, running fetch/scoring scripts, fault-tolerance playbook, brief templates, complete signal ledger with reviews → https://jackstoneai.gumroad.com/l/dmpgz
-
-## 真实运行记录（不吹）
-
-| 日期 | 覆盖账号 | 进入评分帖子 | 精选 |
+| Date | Coverage | Posts scored | Picks |
 |---|---|---|---|
 | 2026-12-23 | 91/100 | 441 | 18 |
 | 2026-12-24 | 90/100 | 357 | 16 |
-| 2026-12-25 | 53/100（上游故障，如实标注） | 225 | 16 |
+| 2026-12-25 | 53/100 (upstream failure, labeled as such) | 225 | 16 |
 | 2026-12-26 | 90/100 | 316 | 16 |
 | 2026-12-27 | 91/100 | 288 | 17 |
 
-纪律：抓不到就写抓不到，禁止虚构数据；收入数字一律标注“自述未核实”；某板块当天无合格内容就写“今日无”，不凑数。
+Rules: if it can't be fetched, the brief says so — no fabricated data. Self-reported revenue numbers are labeled "self-reported, unverified." If a section has nothing worth picking that day, it says so instead of padding.
 
-## 五类账号配比（选号标准）
+## The account mix (selection criteria)
 
-| 类别 | 数量 | 选号标准 |
+| Category | Count | Selection criteria |
 |---|---|---|
-| 海外赚钱 / 一人公司 | 30 | 有真实产品和定价页，晒收入但能交叉验证，讲打法不只晒截图 |
-| AI 一手 | 25 | 实验室、创始人、核心研究者本人，只收源头不收搬运 |
-| Agent / 开源 | 20 | 在做工具的人，帖子里有仓库链接和实测 |
-| 中文 AI / 趋势 | 15 | 中文区头部实践者，看中文语境下什么真被收藏 |
-| 免费福利 / 云算力 | 10 | 官方账号为主，免费额度、开源发布第一时间知道 |
+| Indie makers / money | 30 | Real products with pricing pages; revenue claims that can be cross-checked; playbooks, not just screenshots |
+| AI first-hand | 25 | Labs, founders, core researchers — sources only, no reposters |
+| Agent / open source | 20 | People building tools; posts include repo links and hands-on tests |
+| Chinese AI / trends | 15 | Leading Chinese-language practitioners; what actually gets bookmarked in that scene |
+| Freebies / cloud credits | 10 | Mostly official accounts; free tiers and open-source releases, first |
 
-完整 100 账号名单与替换规则在完整版里。免费版给的是配比和标准，你按自己的方向填名单，效果不差。
+The full 100-account list with replacement rules is in the full pack. The free version gives you the mix and the criteria — fill in your own list for your direction and it works nearly as well.
 
-## 评分公式（为什么小号倍数比大 V 浏览值钱）
+## Scoring formula (why the small-account multiple beats big-account views)
 
 ```
-得分 = 方向关键词权重（赚钱/免费/开源/AI一手）
-     + log(浏览) + log(收藏)×高权重 + log(点赞)
-     + 小号爆款加分：粉丝<5万 且 浏览÷粉丝 ≥3，倍数越高加分越多（封顶）
-     + 长文加分 − 回复惩罚 − 无链接短帖惩罚
-     × 账号权重 × 类别权重
+score = topic keyword weights (money / freebies / open source / AI first-hand)
+      + log(views) + log(bookmarks) × high weight + log(likes)
+      + small-account breakout bonus: under 50k followers and views ÷ followers ≥ 3,
+        higher multiple = bigger bonus (capped)
+      + long-form bonus − reply penalty − no-link short-post penalty
+      × account weight × category weight
 ```
 
-关键洞察：大 V 浏览高是存量，小号帖子浏览÷粉丝倍数高才是增量信号——说明这个选题/公式本身在破圈，普通人抄得动。收藏权重给最高，因为收藏=“我想拿走用”，是离付费最近的动作。
+The key insight: a big account's views are stock. A small account's views-to-followers multiple is a flow signal — the topic or format itself is breaking out, and that's copyable. Bookmarks get the highest weight because a bookmark means "I want to take this and use it" — the action closest to paying.
 
-## 一条可抄提示词
+## A copy-paste prompt
 
-见 [prompt.md](prompt.md)。把兴趣方向换成你自己的，丢给任意 AI Agent 就能跑出第一版简报。
+See [prompt.md](prompt.md). Swap in your own direction, hand it to any AI agent, and you'll get a first version of the brief.
 
-## 信号台账（简报和情报的区别）
+## Signal ledger (the difference between a brief and intelligence)
 
-资讯看完就忘，台账逼你下判断、到期复盘。模板见 [templates/信号台账模板.md](templates/信号台账模板.md)，真实示例见 [examples/台账示例-Day1.md](examples/台账示例-Day1.md)。
+News is forgotten; a ledger forces a judgment and a review date. Template: [templates/信号台账模板.md](templates/信号台账模板.md). Real example: [examples/台账示例-Day1.md](examples/台账示例-Day1.md).
 
-规则只有三条：只记能被证伪的判断；自述数字标注未核实；复查时写结果，不改原判断。
+Three rules only: log judgments that can be proven wrong; label self-reported numbers as unverified; at review time, record the outcome — never edit the original call.
 
-## 完整版有什么
+## What's in the full pack
 
-- 100 账号完整名单 + 每类替换规则（账号失效、变味时怎么换）
-- 抓取与容错全套：主源/备源、间隔重试、缓存兜底、覆盖率标注纪律
-- 评分权重全表 + 按反馈每周调权的方法
-- 简报五板块模板（赚钱机会 / 小号爆款 / 免费福利 / 潜力开源 / AI 一手）
-- 信号台账全套：全部已记信号 + 每次复盘结果（命中翻车都晒）
-- 从简报到选题：一条信号怎么变成中文长帖
-- 常见坑：回复曝光不计入分成、带链接评论的可见性代价、索引覆盖≠全量
+- The 100-account list + replacement rules for each category (what to do when an account dies or goes stale)
+- Fetch + fault tolerance, end to end: primary/backup sources, retry spacing, cache fallback, coverage-labeling discipline
+- The full scoring-weight table + how to retune weekly from feedback
+- Brief templates for all five sections (money opportunities / small-account breakouts / freebies / promising open source / AI first-hand)
+- The complete signal ledger: every signal logged so far + every review, hits and misses
+- From brief to content: turning one signal into a post
+- Pitfalls: reply impressions don't count toward revenue share, the visibility cost of link comments, index coverage ≠ full coverage
 
-完整版链接：https://jackstoneai.gumroad.com/l/dmpgz （$19，可自愿多付）
+Full pack: https://jackstoneai.gumroad.com/l/dmpgz ($19, pay what you want above that)
 
 ---
 
-作者：Jackstone（趋势猎手）· 公开记录普通人用 AI Agent 走向主权个体的过程
+Author: Jackstone — publicly documenting the path from ordinary person to sovereign individual with AI agents.
+
+## 中文附注
+
+免费版公开账号配比、评分公式、可抄提示词与信号台账模板；完整版（100 账号名单 + 在跑脚本 + 台账全套）$19：https://jackstoneai.gumroad.com/l/dmpgz 。真实运行记录见上表，抓不到如实标注、禁止虚构。
