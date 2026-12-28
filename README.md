@@ -15,6 +15,13 @@ This is the free, open-source version: the account mix, the scoring formula, a c
 | 2026-12-25 | 53/100 (upstream failure, labeled as such) | 225 | 16 |
 | 2026-12-26 | 90/100 | 316 | 16 |
 | 2026-12-27 | 91/100 | 288 | 17 |
+| 2026-12-28 | 91/100 | 294 | 18 |
+
+## See a real brief
+
+[Sample output from this morning's run](examples/sample-output-2026-12-28.md) — an excerpt with real numbers and original links, showing exactly how each pick is formatted.
+
+Prefer to install it as a skill? [skill/SKILL.md](skill/SKILL.md) is a free lite version: account mix, scoring formula, and ledger rules, ready to drop into your agent.
 
 Rules: if it can't be fetched, the brief says so — no fabricated data. Self-reported revenue numbers are labeled "self-reported, unverified." If a section has nothing worth picking that day, it says so instead of padding.
 
