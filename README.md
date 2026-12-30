@@ -37,7 +37,7 @@ Rules: if it can't be fetched, the brief says so — no fabricated data. Self-re
 | Chinese AI / trends | 18 | Leading Chinese-language practitioners; what actually gets bookmarked in that scene |
 | Free tools / credits / perks | 5 | Mostly official accounts; free tiers, credits and open-source releases, first |
 
-The full 100-account list with replacement rules is in the full pack. The free version gives you the mix and the criteria — fill in your own list for your direction and it works nearly as well.
+The full 100-account list with replacement rules is in the full pack ($19): the actual list behind the run record above, the running fetch/scoring scripts, and the signal ledger with reviews. The free version gives you the mix and the criteria to build your own list for your direction.
 
 ## Scoring formula (why the small-account multiple beats big-account views)
 
