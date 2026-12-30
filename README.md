@@ -16,10 +16,12 @@ This is the free, open-source version: the account mix, the scoring formula, a c
 | 2026-12-26 | 90/100 | 316 | 16 |
 | 2026-12-27 | 91/100 | 288 | 17 |
 | 2026-12-28 | 91/100 | 294 | 18 |
+| 2026-12-29 | 100/100 | 440 | 17 |
+| 2026-12-30 | 100/100 | 459 | 17 |
 
 ## See a real brief
 
-[Sample output from this morning's run](examples/sample-output-2026-12-28.md) — an excerpt with real numbers and original links, showing exactly how each pick is formatted.
+[Sample output (2026-12-28 run)](examples/sample-output-2026-12-28.md) — an excerpt with real numbers and original links, showing exactly how each pick is formatted.
 
 Prefer to install it as a skill? [skill/SKILL.md](skill/SKILL.md) is a free lite version: account mix, scoring formula, and ledger rules, ready to drop into your agent.
 
@@ -30,10 +32,10 @@ Rules: if it can't be fetched, the brief says so — no fabricated data. Self-re
 | Category | Count | Selection criteria |
 |---|---|---|
 | Indie makers / money | 30 | Real products with pricing pages; revenue claims that can be cross-checked; playbooks, not just screenshots |
-| AI first-hand | 25 | Labs, founders, core researchers — sources only, no reposters |
-| Agent / open source | 20 | People building tools; posts include repo links and hands-on tests |
-| Chinese AI / trends | 15 | Leading Chinese-language practitioners; what actually gets bookmarked in that scene |
-| Freebies / cloud credits | 10 | Mostly official accounts; free tiers and open-source releases, first |
+| AI first-hand | 24 | Labs, founders, core researchers — sources only, no reposters |
+| Agent / open source | 23 | People building tools; posts include repo links and hands-on tests |
+| Chinese AI / trends | 18 | Leading Chinese-language practitioners; what actually gets bookmarked in that scene |
+| Free tools / credits / perks | 5 | Mostly official accounts; free tiers, credits and open-source releases, first |
 
 The full 100-account list with replacement rules is in the full pack. The free version gives you the mix and the criteria — fill in your own list for your direction and it works nearly as well.
 
