@@ -6,6 +6,8 @@ This is the free, open-source version: the account mix, the scoring formula, a c
 
 **Full pack ($19):** the actual 100-account list with replacement rules, the running fetch/scoring scripts, the fault-tolerance playbook, brief templates, and the complete signal ledger with reviews → https://jackstoneai.gumroad.com/l/dmpgz
 
+Prefer reading the result? The Daily X Intel Brief — Founding Edition ($49, archive + 90 days of update files): https://jackstoneai.gumroad.com/l/confno
+
 ## Real run record
 
 | Date | Coverage | Posts scored | Picks |
